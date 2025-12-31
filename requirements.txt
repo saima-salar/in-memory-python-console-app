@@ -1,0 +1,3 @@
+# Requirements for the Todo CLI Application
+# Core dependencies (using standard library only for Phase-I compliance)
+# No external dependencies required beyond Python 3.8+ standard library
